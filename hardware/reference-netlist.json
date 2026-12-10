@@ -1,0 +1,378 @@
+{
+  "U1": {
+    "value": "N32S032",
+    "part": "N32S032",
+    "stock": "C841393",
+    "pins": {
+      "1": "USB_DP",
+      "2": "USB_DM",
+      "3": "GPIO21",
+      "4": "GPIO20",
+      "5": "GPIO3",
+      "6": "GPIO2",
+      "7": "GPIO1",
+      "8": "GPIO0",
+      "9": "GND",
+      "10": "GPIO4",
+      "11": "GPIO5",
+      "12": "GPIO22",
+      "13": "GPIO23",
+      "14": "GPIO26",
+      "15": "GPIO27",
+      "16": "GPIO24",
+      "17": "GPIO25",
+      "18": "GPIO7",
+      "19": "GPIO6",
+      "20": "GPIO13",
+      "21": "GPIO12",
+      "22": "GPIO11",
+      "23": "GPIO10",
+      "24": "GPIO9",
+      "25": "GPIO8",
+      "26": "GND",
+      "27": "GND",
+      "28": "WAKEUP0",
+      "29": "WAKEUP1",
+      "30": "VCC33_EXT",
+      "31": "VBUS",
+      "32": "USB_VDD33",
+      "33": "GND"
+    }
+  },
+  "U3": {
+    "value": "USBLC6-2SC6",
+    "part": "USBLC6-2SC6",
+    "stock": "C2687116",
+    "pins": {
+      "1": "USB_DP",
+      "2": "GND",
+      "3": "USB_DM",
+      "4": "USB_DM",
+      "5": "VBUS",
+      "6": "USB_DP"
+    }
+  },
+  "C3": {
+    "value": "1uF",
+    "part": "CL10A105KB8NNNC",
+    "stock": "C15849",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    }
+  },
+  "C4": {
+    "value": "1uF",
+    "part": "CL10A105KB8NNNC",
+    "stock": "C15849",
+    "pins": {
+      "1": "USB_VDD33",
+      "2": "GND"
+    }
+  },
+  "C5": {
+    "value": "4.7uF",
+    "part": "CL21A475KAQNNNE",
+    "stock": "C1779",
+    "pins": {
+      "1": "VBUS",
+      "2": "GND"
+    }
+  },
+  "C8": {
+    "value": "1uF",
+    "part": "CL10A105KB8NNNC",
+    "stock": "C15849",
+    "pins": {
+      "1": "VCC33_EXT",
+      "2": "GND"
+    }
+  },
+  "R7": {
+    "value": "1kΩ",
+    "part": "0402WGF1001TCE",
+    "stock": "C11702",
+    "pins": {
+      "1": "BOOT_STRAP",
+      "2": "GPIO2"
+    }
+  },
+  "R8": {
+    "value": "10kΩ",
+    "part": "0402WGF1002TCE",
+    "stock": "C25744",
+    "pins": {
+      "1": "GPIO2",
+      "2": "GND"
+    }
+  },
+  "R11": {
+    "value": "100kΩ",
+    "part": "0402WGF1003TCE",
+    "stock": "C25741",
+    "pins": {
+      "1": "WAKEUP0",
+      "2": "GND"
+    }
+  },
+  "R12": {
+    "value": "100kΩ",
+    "part": "0402WGF1003TCE",
+    "stock": "C25741",
+    "pins": {
+      "1": "WAKEUP1",
+      "2": "GND"
+    }
+  },
+  "JP1": {
+    "value": "2.54 mm 1x2 SMT",
+    "part": "DZ254S-11-02-48",
+    "stock": "C5160785",
+    "pins": {
+      "1": "USB_VDD33",
+      "2": "BOOT_STRAP"
+    }
+  },
+  "J1": {
+    "value": "USB-A_PCB_EDGE",
+    "part": null,
+    "stock": null,
+    "pins": {
+      "1": "VBUS",
+      "2": "USB_DM",
+      "3": "USB_DP",
+      "4": "GND"
+    }
+  },
+  "J2": {
+    "value": null,
+    "part": "PZ254-1-15-Z-8.5",
+    "stock": "C3012217",
+    "pins": {
+      "1": "GND",
+      "2": "GPIO3",
+      "3": "GPIO2",
+      "4": "GPIO1",
+      "5": "GPIO0",
+      "6": "GPIO4",
+      "7": "GPIO5",
+      "8": "GPIO22",
+      "9": "GPIO23",
+      "10": "GPIO26",
+      "11": "GPIO27",
+      "12": "GPIO24",
+      "13": "GPIO25",
+      "14": "GPIO7",
+      "15": "GND"
+    }
+  },
+  "J3": {
+    "value": null,
+    "part": "PZ254-1-15-Z-8.5",
+    "stock": "C3012217",
+    "pins": {
+      "1": "GND",
+      "2": "GPIO20",
+      "3": "GPIO21",
+      "4": "VCC33_EXT",
+      "5": "WAKEUP1",
+      "6": "WAKEUP0",
+      "7": "GPIO8",
+      "8": "GPIO9",
+      "9": "GPIO10",
+      "10": "GPIO11",
+      "11": "GPIO12",
+      "12": "GPIO13",
+      "13": "GPIO6",
+      "14": "VBUS",
+      "15": "GND"
+    }
+  },
+  "D1": {
+    "value": null,
+    "part": "PD12-21B/TR8",
+    "stock": "C264384",
+    "pins": {
+      "1": "GND",
+      "2": "PD_K",
+      "3": ""
+    }
+  },
+  "R13": {
+    "value": "22kΩ",
+    "part": "0402WGF2202TCE",
+    "stock": "C25768",
+    "pins": {
+      "1": "TIA_OUT",
+      "2": "PD_K"
+    }
+  },
+  "C13": {
+    "value": "33pF",
+    "part": "CL10C330JB8NNNC",
+    "stock": "C1663",
+    "pins": {
+      "1": "TIA_OUT",
+      "2": "PD_K"
+    }
+  },
+  "C14": {
+    "value": "100nF",
+    "part": "CC0603KRX7R9BB104",
+    "stock": "C14663",
+    "pins": {
+      "1": "VCC33_EXT",
+      "2": "GND"
+    }
+  },
+  "C15": {
+    "value": "10nF",
+    "part": "0603B103K500NT",
+    "stock": "C57112",
+    "pins": {
+      "1": "TIA_OUT",
+      "2": "AC_IN"
+    }
+  },
+  "R15": {
+    "value": "10kΩ",
+    "part": "0402WGF1002TCE",
+    "stock": "C25744",
+    "pins": {
+      "1": "AC_IN",
+      "2": "AMP_MINUS"
+    }
+  },
+  "R16": {
+    "value": "47kΩ",
+    "part": "0402WGF4702TCE",
+    "stock": "C25792",
+    "pins": {
+      "1": "GPIO26",
+      "2": "AMP_MINUS"
+    }
+  },
+  "C16": {
+    "value": "33pF",
+    "part": "CL10C330JB8NNNC",
+    "stock": "C1663",
+    "pins": {
+      "1": "GPIO26",
+      "2": "AMP_MINUS"
+    }
+  },
+  "R17": {
+    "value": "10kΩ",
+    "part": "0402WGF1002TCE",
+    "stock": "C25744",
+    "pins": {
+      "1": "VCC33_EXT",
+      "2": "GPIO27"
+    }
+  },
+  "R18": {
+    "value": "10kΩ",
+    "part": "0402WGF1002TCE",
+    "stock": "C25744",
+    "pins": {
+      "1": "GPIO27",
+      "2": "GND"
+    }
+  },
+  "C17": {
+    "value": "1uF",
+    "part": "CL10A105KB8NNNC",
+    "stock": "C15849",
+    "pins": {
+      "1": "GPIO27",
+      "2": "GND"
+    }
+  },
+  "R22": {
+    "value": "2.2kΩ",
+    "part": "0402WGF2201TCE",
+    "stock": "C25879",
+    "pins": {
+      "1": "GPIO26",
+      "2": "GPIO7"
+    }
+  },
+  "R23": {
+    "value": "1kΩ",
+    "part": "0402WGF1001TCE",
+    "stock": "C11702",
+    "pins": {
+      "1": "GPIO7",
+      "2": "GND"
+    }
+  },
+  "C20": {
+    "value": "1nF",
+    "part": "CL10B102KB8NNNC",
+    "stock": "C1588",
+    "pins": {
+      "1": "GPIO7",
+      "2": "GND"
+    }
+  },
+  "D2": {
+    "value": null,
+    "part": "IR26-61C/L302/TR8",
+    "stock": "C181893",
+    "pins": {
+      "1": "IR1_K",
+      "2": "LED_A"
+    }
+  },
+  "R26": {
+    "value": "220Ω",
+    "part": "0603WAF2200T5E",
+    "stock": "C22962",
+    "pins": {
+      "1": "GPIO6",
+      "2": "LED_A"
+    }
+  },
+  "D3": {
+    "value": null,
+    "part": "IR26-61C/L302/TR8",
+    "stock": "C181893",
+    "pins": {
+      "1": "GND",
+      "2": "IR1_K"
+    }
+  },
+  "D4": {
+    "value": null,
+    "part": "KT-0603R",
+    "stock": "C2286",
+    "pins": {
+      "1": "RED_LED_A",
+      "2": "GND"
+    }
+  },
+  "R27": {
+    "value": "1kΩ",
+    "part": "0402WGF1001TCE",
+    "stock": "C11702",
+    "pins": {
+      "1": "GPIO25",
+      "2": "RED_LED_A"
+    }
+  },
+  "U2": {
+    "value": null,
+    "part": "LMV358",
+    "stock": "C504569",
+    "pins": {
+      "1": "TIA_OUT",
+      "2": "PD_K",
+      "3": "GPIO27",
+      "4": "GND",
+      "5": "GPIO27",
+      "6": "AMP_MINUS",
+      "7": "GPIO26",
+      "8": "VCC33_EXT"
+    }
+  }
+}

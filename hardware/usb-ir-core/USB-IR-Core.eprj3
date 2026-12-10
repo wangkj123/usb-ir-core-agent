@@ -1,0 +1,60 @@
+{
+  "name": "USB-IR-Core",
+  "format": "folder",
+  "content": "N32S032 USB and infrared core board",
+  "default_sheet": "c293289f22ea7298",
+  "profile": {
+    "boards": {
+      "c8fad9ad8f6a8c61": {
+        "uuid": "c8fad9ad8f6a8c61",
+        "title": "USB IR Core",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "d7281ea0001b051f": {
+        "uuid": "d7281ea0001b051f",
+        "name": "USB-IR",
+        "board": "c8fad9ad8f6a8c61"
+      }
+    },
+    "sheets": {
+      "c293289f22ea7298": {
+        "uuid": "c293289f22ea7298",
+        "title": "Core",
+        "schematic_uuid": "d7281ea0001b051f",
+        "zIndex": 1
+      },
+      "b333ddc8eb076367": {
+        "uuid": "b333ddc8eb076367",
+        "title": "Headers",
+        "schematic_uuid": "d7281ea0001b051f",
+        "zIndex": 2
+      },
+      "ef623accc40f6af4": {
+        "uuid": "ef623accc40f6af4",
+        "title": "IR-Receiver",
+        "schematic_uuid": "d7281ea0001b051f",
+        "zIndex": 3
+      },
+      "6a02b779cce86638": {
+        "uuid": "6a02b779cce86638",
+        "title": "IR-Emitter",
+        "schematic_uuid": "d7281ea0001b051f",
+        "zIndex": 4
+      }
+    },
+    "pcbs": {
+      "7aa6e3898a88139b": {
+        "uuid": "7aa6e3898a88139b",
+        "title": "USB-IR-Core",
+        "board": "c8fad9ad8f6a8c61"
+      }
+    },
+    "panels": {},
+    "blockSymbols": {}
+  },
+  "config": {
+    "defaultSheet": "c293289f22ea7298"
+  }
+}
