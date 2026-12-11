@@ -2,6 +2,8 @@
 
 #嘉立创EDA AI生态热身赛
 
+**立项复审入口**　交付 Codex Agent Skill 及只读接线核验脚本。用 N32S032 四页工程和独立 Type-C 555 呼吸灯工程各验证正常、错接、缺少装配配置三种情况。[物理脚号、规则来源和复现命令](docs/interface-acceptance.md) · [六项运行结果](evidence/interface-review.json)
+
 用同一块 N32S032 USB 核心板做国密算法二次开发、加密红外串口和嵌入式核心板。开发者可从 USB CDC 虚拟串口或 3.3 V UART 使用同一套开发接口。设计助手读取嘉立创 EDA 工程，按 USB 直插、杜邦线、排针或载板焊装生成接线表，并把实际引脚与开发包示例对应起来。
 
 ## 立项目标
@@ -10,7 +12,7 @@
 
 产品目标包括加密红外无线串口、密码算法实验及嵌入式核心板。设计数据检查、协议软件验证和实物结果分别留证。
 
-![从本项目 PCB 文件提取的两层主要走线](media/copper.png)
+![嘉立创 EDA 导出的 N32S032 核心板 3D 预览](media/board-3d.png)
 
 ## 五分钟复现
 
@@ -36,9 +38,11 @@ python -m unittest discover -s tests -v
 |原理图变化|程序更改临时副本的 Headers 页，识别该页指纹变化，返回空接线表。此用例的预期结果为成功拦截。|
 |加密帧|随机生成单向会话密钥，正确收回二进制载荷，篡改与重放均被拒绝。发送和接收在主机内运行。|
 
-每例应返回 `case_passed: true`。原始 JSON、各装配方式 CSV 和 CLI 格式检查结果位于 [evidence](evidence)。[观看或下载 72 秒演示](media/demo.mp4)
+每例应返回 `case_passed: true`。原始 JSON、各装配方式 CSV 和 CLI 格式检查结果位于 [evidence](evidence)。[观看或下载 2 分 11 秒演示](media/demo.mp4)
 
 [浏览器播放演示并查看参赛简介](https://wangkj123.github.io/usb-ir-core-agent/)
+
+视频重放了 Core 页排版和连线、PCB 两网自动布线、3D 预览及 `$usb-ir-core`。编辑器重开 Core 页仍读到 61 组导线。PCB 演示副本的 DRC 由 7 项降到 3 项，剩余间距问题需处理后才能用于制板。[新版 Core 页](media/core-schematic.png) · [重放步骤](docs/replay.md)
 
 ## 国密算法开发包
 

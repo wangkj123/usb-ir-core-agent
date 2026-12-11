@@ -73,10 +73,10 @@ def pcb_file(project):
         raise ValueError("Invalid PCB path")
     return path
 
-def check_sheets(project):
+def check_sheets(project, baseline_path=SHEET_REFERENCE):
     """A changed schematic must be reviewed before its frozen netlist can guide wiring."""
     profile = json.loads(project.read_text(encoding="utf-8-sig"))["profile"]
-    baseline = json.loads(SHEET_REFERENCE.read_text(encoding="utf-8"))
+    baseline = json.loads(baseline_path.read_text(encoding="utf-8"))
     issues = []
     if set(profile["sheets"]) != set(baseline):
         issues.append("Schematic sheet set differs from the reviewed board")
@@ -91,7 +91,7 @@ def check_sheets(project):
             issues.append(f"{sheet['title']}: schematic changed; re-export and review the reference netlist")
     return issues
 
-def mismatches(board, reference):
+def mismatches(board, reference, value_checks=("R26", "R27")):
     issues = []
     for ref in sorted(board.keys() | reference.keys()):
         if ref not in board or ref not in reference:
@@ -101,7 +101,7 @@ def mismatches(board, reference):
         for pin in sorted(actual.keys() | expected.keys()):
             if actual.get(pin) != expected.get(pin) or pin not in actual or pin not in expected:
                 issues.append(f"{ref}.{pin}: expected {expected.get(pin)}, found {actual.get(pin)}")
-    for ref in ("R26", "R27"):
+    for ref in value_checks:
         if ref in board and board[ref]["value"] != reference[ref]["value"]:
             issues.append(f"{ref}: expected {reference[ref]['value']}, found {board[ref]['value']}")
     return issues

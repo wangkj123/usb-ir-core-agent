@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "boards": {
+    "n32s032": {
+      "sheet_baseline": "sheet-baseline.json",
+      "netlist": {"path": "reference-netlist.json", "format": "reference-netlist"},
+      "review_reference": "docs/interface-acceptance.md#n32s032-core",
+      "value_checks": ["R26", "R27"],
+      "variants": {
+        "usb": {
+          "contacts": [["J1", "1", "VBUS", "USB 5 V"], ["J1", "2", "USB_DM", "USB D−"], ["J1", "3", "USB_DP", "USB D+"], ["J1", "4", "GND", "Common ground"]],
+          "notes": ["USB is the only selected power input."]
+        },
+        "uart": {
+          "contacts": [["J2", "8", "GPIO22", "Board TX to host RX"], ["J2", "9", "GPIO23", "Board RX from host TX"], ["J3", "14", "VBUS", "5 V input"], ["J3", "15", "GND", "Common ground"]],
+          "notes": ["Use 3.3 V UART logic.", "J3.4 is a 3.3 V output. Use a single supply."]
+        },
+        "header": {
+          "contacts": [["J2", "8", "GPIO22", "Board TX to host RX"], ["J2", "9", "GPIO23", "Board RX from host TX"], ["J3", "14", "VBUS", "5 V input"], ["J3", "15", "GND", "Common ground"]],
+          "notes": ["Two 15-position rows, 2.54 mm pitch. Verify pin 1 orientation.", "Use 3.3 V UART logic and a single supply."]
+        },
+        "solder": {
+          "contacts": [["J2", "8", "GPIO22", "Board TX to carrier RX"], ["J2", "9", "GPIO23", "Board RX from carrier TX"], ["J3", "14", "VBUS", "5 V input after USB removal"], ["J3", "15", "GND", "Common ground"]],
+          "notes": ["Retain the four pads on the carrier side. Independently verify cut, plating and fit.", "Use 3.3 V UART logic and a single supply."]
+        }
+      }
+    },
+    "breathing-light": {
+      "sheet_baseline": "lamp-sheet-baseline.json",
+      "netlist": {"path": "../practice/design.json", "format": "design-parts"},
+      "review_reference": "docs/interface-acceptance.md#breathing-light",
+      "value_checks": [],
+      "variants": {
+        "usb-charge": {
+          "contacts": [["J1", "1", "GND", "Common ground"], ["J1", "2", "VBUS", "USB charging input"]],
+          "notes": ["Verify USB breakout footprint orientation and USB input. Other pins are unused in the motherboard design."]
+        },
+        "battery": {
+          "contacts": [["J2", "1", "BAT", "Protected single-cell battery positive"], ["J2", "2", "GND", "Battery negative"]],
+          "notes": ["Verify connector polarity on the assembled cable. Battery-only test with USB disconnected."]
+        }
+      }
+    }
+  }
+}

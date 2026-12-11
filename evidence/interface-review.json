@@ -1,0 +1,164 @@
+[
+  {
+    "project": "hardware/usb-ir-core/USB-IR-Core.eprj3",
+    "board": "n32s032",
+    "case": "normal",
+    "exit": 0,
+    "csv_created": true,
+    "result": {
+      "ok": true,
+      "board": "n32s032",
+      "variant": "solder",
+      "issues": [],
+      "contacts": [
+        {
+          "connector": "J2",
+          "pin": "8",
+          "net": "GPIO22",
+          "role": "Board TX to carrier RX"
+        },
+        {
+          "connector": "J2",
+          "pin": "9",
+          "net": "GPIO23",
+          "role": "Board RX from carrier TX"
+        },
+        {
+          "connector": "J3",
+          "pin": "14",
+          "net": "VBUS",
+          "role": "5 V input after USB removal"
+        },
+        {
+          "connector": "J3",
+          "pin": "15",
+          "net": "GND",
+          "role": "Common ground"
+        }
+      ],
+      "scope": "Read-only comparison of reviewed design pin assignments",
+      "notes": [
+        "Retain the four pads on the carrier side. Independently verify cut, plating and fit.",
+        "Use 3.3 V UART logic and a single supply."
+      ],
+      "review_reference": "docs/interface-acceptance.md#n32s032-core",
+      "components": 34,
+      "pads": 138
+    }
+  },
+  {
+    "project": "hardware/usb-ir-core/USB-IR-Core.eprj3",
+    "board": "n32s032",
+    "case": "wrong-pin",
+    "exit": 1,
+    "csv_created": false,
+    "result": {
+      "ok": false,
+      "board": "n32s032",
+      "variant": "solder",
+      "issues": [
+        "J2.8: expected GPIO22, found GPIO23"
+      ],
+      "contacts": [],
+      "scope": "Read-only comparison of reviewed design pin assignments",
+      "notes": [
+        "Retain the four pads on the carrier side. Independently verify cut, plating and fit.",
+        "Use 3.3 V UART logic and a single supply."
+      ],
+      "review_reference": "docs/interface-acceptance.md#n32s032-core",
+      "components": 34,
+      "pads": 138
+    }
+  },
+  {
+    "project": "hardware/usb-ir-core/USB-IR-Core.eprj3",
+    "board": "n32s032",
+    "case": "missing-variant",
+    "exit": 1,
+    "csv_created": false,
+    "result": {
+      "ok": false,
+      "board": "n32s032",
+      "variant": null,
+      "issues": [
+        "Choose a reviewed assembly variant: usb, uart, header, solder"
+      ],
+      "contacts": [],
+      "scope": "Read-only comparison of reviewed design pin assignments"
+    }
+  },
+  {
+    "project": "practice/BreathingLight/BreathingLight.eprj3",
+    "board": "breathing-light",
+    "case": "normal",
+    "exit": 0,
+    "csv_created": true,
+    "result": {
+      "ok": true,
+      "board": "breathing-light",
+      "variant": "battery",
+      "issues": [],
+      "contacts": [
+        {
+          "connector": "J2",
+          "pin": "1",
+          "net": "BAT",
+          "role": "Protected single-cell battery positive"
+        },
+        {
+          "connector": "J2",
+          "pin": "2",
+          "net": "GND",
+          "role": "Battery negative"
+        }
+      ],
+      "scope": "Read-only comparison of reviewed design pin assignments",
+      "notes": [
+        "Verify connector polarity on the assembled cable. Battery-only test with USB disconnected."
+      ],
+      "review_reference": "docs/interface-acceptance.md#breathing-light",
+      "components": 23,
+      "pads": 69
+    }
+  },
+  {
+    "project": "practice/BreathingLight/BreathingLight.eprj3",
+    "board": "breathing-light",
+    "case": "wrong-pin",
+    "exit": 1,
+    "csv_created": false,
+    "result": {
+      "ok": false,
+      "board": "breathing-light",
+      "variant": "battery",
+      "issues": [
+        "J2.1: expected BAT, found GND"
+      ],
+      "contacts": [],
+      "scope": "Read-only comparison of reviewed design pin assignments",
+      "notes": [
+        "Verify connector polarity on the assembled cable. Battery-only test with USB disconnected."
+      ],
+      "review_reference": "docs/interface-acceptance.md#breathing-light",
+      "components": 23,
+      "pads": 69
+    }
+  },
+  {
+    "project": "practice/BreathingLight/BreathingLight.eprj3",
+    "board": "breathing-light",
+    "case": "missing-variant",
+    "exit": 1,
+    "csv_created": false,
+    "result": {
+      "ok": false,
+      "board": "breathing-light",
+      "variant": null,
+      "issues": [
+        "Choose a reviewed assembly variant: usb-charge, battery"
+      ],
+      "contacts": [],
+      "scope": "Read-only comparison of reviewed design pin assignments"
+    }
+  }
+]

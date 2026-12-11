@@ -1,0 +1,14 @@
+本项目交付 Codex Agent Skill「usb-ir-core」及只读 CLI「interface_check.py」，解决不同装配方式下的引脚核验与接线表生成问题。
+
+输入为嘉立创 EDA 文件夹工程的 .eprj3 入口、板型和明确的装配变体。脚本定位 .esch2 和 .epcb2，读取物理焊盘网络，与已人工核对的规则和原理图基线比较。规则来源、焊盘号、信号方向及供电条件见 docs/interface-acceptance.md 和 hardware/assembly-rules.json。
+
+N32S032 采用四页工程，支持 USB 直插、杜邦线 UART、双排针和去 USB 后焊装。载板变体用 J2.8 TX、J2.9 RX、J3.14 5 V、J3.15 GND。第二块是独立的 Type-C 充电 555 呼吸灯工程，支持 USB 充电及电池供电两种配置。电池端 J2.1 为正极，J2.2 为负极。
+
+已在两块工程各运行正常、错接、缺少装配配置。两项正常案例均生成 CSV。两项错接均定位具体焊盘，分别为核心板 J2.8 和呼吸灯 J2.1。两项配置缺失均提示补齐。四项异常退出码均为 1，接线结果均为空，未生成接线 CSV。评委在仓库运行 python replay/verify_interfaces.py 即可复现，原始结果见 evidence/interface-review.json。
+
+本阶段验收为图纸与焊盘网络的只读核对。机械、供电和板间光链路待样板实测。SM3、SM4-GCM 为独立主机端实验，范围与结果见 evidence/gm-sdk-run.json。
+
+公开仓库 https://github.com/wangkj123/usb-ir-core-agent
+接线规则与验收 https://github.com/wangkj123/usb-ir-core-agent/blob/main/docs/interface-acceptance.md
+Skill 下载 https://wangkj123.github.io/usb-ir-core-agent/downloads/usb-ir-core-skill.zip
+操作演示 https://wangkj123.github.io/usb-ir-core-agent/

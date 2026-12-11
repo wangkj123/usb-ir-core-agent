@@ -2,12 +2,27 @@
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>N32S032 国密算法开发板与加密红外串口</title>
 <style>
-body{font:17px/1.65 system-ui,sans-serif;margin:0;background:#101d29;color:#e4eef4}
-main{max-width:960px;margin:4vh auto;padding:0 5vw 4vh}h1{font-size:clamp(1.5rem,4vw,2.4rem);line-height:1.3}
-video{width:100%;background:#122635;border-radius:9px}a{color:#87e5c9}figcaption{margin:.65em 0}figure{margin:1.2em 0}
+body{font:17px/1.65 system-ui,"Microsoft YaHei",sans-serif;margin:0;background:#0e1824;color:#e4eef4}
+main{width:min(1120px,90vw);margin:4vh auto 6vh}
+.hero{display:grid;grid-template-columns:1fr 1.22fr;gap:2.2rem;align-items:center}
+.hero img,video{width:100%;display:block;border-radius:12px;background:#05080c}
+h1{font-size:clamp(1.7rem,4.3vw,3rem);line-height:1.15;margin:.35em 0 .5em}
+h2{font-size:clamp(1.3rem,3vw,1.8rem);margin:1.55em 0 .6em}
+p,figcaption{color:#b9cad8}a{color:#87e5c9}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.actions a{border:1px solid #436c70;padding:.55em .8em;border-radius:7px;text-decoration:none}
+.actions a:first-child{background:#87e5c9;color:#10222c;font-weight:650}
+figure{margin:0}figcaption{margin:.65em 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:1.1rem}}
 </style>
-<main><h1>N32S032 国密算法开发板与加密红外串口</h1>
-<figure><video controls preload="metadata" poster="media/copper.png" aria-label="72 秒中文操作演示"><source src="media/demo.mp4" type="video/mp4"></video>
-<figcaption>USB 与 UART 共用开发接口。片中用主机参考端点运行 SM3 和 SM4-GCM 示例，并用 AI 核对嘉立创 EDA 工程中的接线。</figcaption></figure>
-<p><a href="media/demo.mp4" download>下载演示视频</a> · <a href="downloads/usb-ir-core-skill.zip" download>下载参赛 Skill</a> · <a href="https://github.com/wangkj123/usb-ir-core-agent">工程与复现命令</a> · <a href="https://github.com/wangkj123/usb-ir-core-agent/blob/main/docs/sdk.md">开发包与协议</a> · <a href="https://github.com/wangkj123/usb-ir-core-agent/blob/main/docs/acceptance.md">目标验收表</a></p>
+<main><header class="hero">
+<div><h1>N32S032 国密算法开发板与加密红外串口</h1>
+<p>用 Codex 驱动嘉立创 EDA，从原理图重放、PCB 自动补线到 3D 预览和接线检查。</p>
+<div class="actions"><a href="#demo">观看完整操作</a><a href="downloads/usb-ir-core-skill.zip" download>下载参赛 Skill</a></div></div>
+<img src="media/board-3d.png" width="1031" height="436" alt="嘉立创 EDA 中的 N32S032 核心板三维预览">
+</header>
+<h2 id="demo">原理图、自动布线与 Agent Skill 演示</h2>
+<figure><video controls preload="metadata" poster="media/board-3d.png" aria-label="131 秒中文操作演示"><source src="media/demo.mp4" type="video/mp4"></video>
+<figcaption>片中显示嘉立创 EDA 的实际作业进度和三维预览。后半段演示向 Codex 输入提示词、调用 <code>$usb-ir-core</code>、读取接线表，以及通过主机参考端点验证 SM3 和 SM4-GCM。</figcaption></figure>
+<p><a href="media/demo.mp4" download>下载演示视频</a> · <a href="media/core-schematic.png">查看新版第一页</a> · <a href="https://github.com/wangkj123/usb-ir-core-agent">工程与复现命令</a> · <a href="https://github.com/wangkj123/usb-ir-core-agent/blob/main/docs/sdk.md">开发包与协议</a> · <a href="https://github.com/wangkj123/usb-ir-core-agent/blob/main/docs/acceptance.md">目标验收表</a></p>
 <p>#嘉立创EDA AI生态热身赛</p></main></html>

@@ -9,6 +9,8 @@ description: 核对嘉立创 EDA 的 N32S032 USB 红外核心板工程。用于 
 
 将装配需求映射为 `usb`（直插）、`uart`（杜邦线）、`header`（排针）或 `solder`（载板焊装）。用户同时考虑两种方式时，分别运行并标出各自的供电和信号条件。
 
+正式接线表使用 `interface_check.py --project PROJECT --board BOARD --variant VARIANT`。核心板的 `BOARD` 为 `n32s032`。第二个样例 `practice/BreathingLight/BreathingLight.eprj3` 的 `BOARD` 为 `breathing-light`，支持 `usb-charge` 和 `battery`。物理脚号和变体规则见工具目录的 `docs/interface-acceptance.md`。装配信息缺失时报告应补的参数。仅在 `ok` 为真时可追加 `--csv` 生成新接线表。
+
 1. 在工具目录执行 `python coreboard.py --mode MODE` 检查随包工程。检查用户指定的工程时追加 `--project PROJECT`。本工具只以随包冻结的 N32S032 网表为验收基准。
 2. 有嘉立创 EDA 专业版 CLI 时追加 `--cli EXE`，查看独立的格式校验结果。离线读取时 `format` 为空。报告注明实际执行的检查层次。
 3. `ok` 为真时，从本次 `contacts` 和 `ir_resistors` 报告位号、TX/RX、供电与限流值。对样例可运行 `python cases.py solder --csv generated/solder.csv` 导出 CSV。焊装还需按载板图核对切线、镀孔和保留侧。

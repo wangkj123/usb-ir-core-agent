@@ -12,6 +12,6 @@
 
 **视频标题**　N32S032 国密算法开发板、加密红外串口与 AI 接线检查
 
-**视频简介**　演示 USB 与 UART 共用的开发接口、SM3 摘要、SM4-GCM 红外帧的模拟收发，以及如何用 AI 从嘉立创 EDA 工程出具接线表。片中终端文本取自真实命令输出。仓库提供工程、开发包、协议、案例和验收表。#嘉立创EDA AI生态热身赛
+**视频简介**　从给 Codex 的设计提示词开始，重放核心页分区和连线生成，查看嘉立创 EDA 的两网自动布线和 3D 预览。随后调用 `$usb-ir-core`，核对载板接线、复现图纸变化拦截，并在主机参考端点运行 SM3 和 SM4-GCM 模拟红外回读。#嘉立创EDA AI生态热身赛
 
 [公开仓库](https://github.com/wangkj123/usb-ir-core-agent) · [在线视频](https://wangkj123.github.io/usb-ir-core-agent/) · [官方活动](https://oshwhub.com/activities/ai-hardware-tool-ecosystem)

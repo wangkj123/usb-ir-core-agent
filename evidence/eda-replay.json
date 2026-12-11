@@ -1,0 +1,30 @@
+{
+  "eda_version": "4.1.128.eafc08c8",
+  "core": {
+    "layout_stage_wire_groups": 0,
+    "reopened_wire_groups": 61,
+    "electrical_records_identical": true
+  },
+  "pcb_demo": {
+    "networks": [
+      "USB_VDD33",
+      "BOOT_STRAP"
+    ],
+    "states": [
+      "running",
+      "running",
+      "completed"
+    ],
+    "progress": [
+      8,
+      55,
+      100
+    ],
+    "new_tracks": 10,
+    "new_vias": 2,
+    "drc_before": 7,
+    "drc_after": 3,
+    "remaining_errors": "3 pre-existing spacing violations"
+  },
+  "record_scope": "Independent project copy; original PCB source is used in the published baseline."
+}
