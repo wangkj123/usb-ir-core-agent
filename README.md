@@ -54,7 +54,7 @@ python gm_sdk.py --reference ir_send 004952ff
 
 ## 在嘉立创 EDA 和 AI 宿主中使用
 
-在嘉立创 EDA 专业版打开 `hardware/usb-ir-core/USB-IR-Core.eprj3`，保留它旁边的 `sch` 和 `pcb` 目录。使用支持本地 Skill 的 AI 宿主加载 `skills/usb-ir-core/SKILL.md`，从仓库根目录发出任务，例如“用这个工程核对去 USB 后的载板供电、串口与红外限流，生成接线表”。Skill 先调用程序，再用工程返回的位号与网络回答。可手动复现同一检查。
+在嘉立创 EDA 专业版打开 `hardware/usb-ir-core/USB-IR-Core.eprj3`，保留它旁边的 `sch` 和 `pcb` 目录。评委可从仓库根目录启动 Codex 后调用 `$usb-ir-core`，也可单独安装 ZIP。Skill 调用程序，再用工程返回的位号与网络回答。[Skill 下载](downloads/usb-ir-core-skill.zip) · [安装和复现](docs/agent-skill.md)
 
 ```console
 python coreboard.py --mode solder --cli "嘉立创EDA专业版可执行文件的完整路径"

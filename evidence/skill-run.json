@@ -1,0 +1,139 @@
+{
+  "local_time": "2026-12-11T11:20:44+08:00",
+  "model_vendor": "OpenAI",
+  "model": "gpt-6.2-sol",
+  "host": "Codex",
+  "usage": "Skill read and executed by the model in the active Codex session from an extracted package",
+  "discovery": {
+    "method": "skills/list",
+    "host_version": "codex_vscode/0.175.0",
+    "skills": [
+      {
+        "name": "usb-ir-core",
+        "enabled": true,
+        "scope": "repo"
+      }
+    ]
+  },
+  "eda_cli_version": "4.1.128.eafc08c8",
+  "skill_bundle_sha256": "8b3bdfa4054f1d9b2c44c652897137a28efaae223b6db188846413eca448042a",
+  "commands": [
+    {
+      "command": "python coreboard.py --mode solder --cli <EDA_CLI>",
+      "exit": 0,
+      "expected": {
+        "ok": true,
+        "cli_errors": 0,
+        "required": [
+          "J2.8",
+          "J2.9",
+          "J3.14",
+          "J3.15"
+        ],
+        "R26": "220 ohm"
+      },
+      "output": {
+        "ok": true,
+        "mode": "solder",
+        "components": 34,
+        "pads": 138,
+        "issues": [],
+        "contacts": [
+          "J2.8 = GPIO22 / UART0_TX -> host RX",
+          "J2.9 = GPIO23 / UART0_RX <- host TX",
+          "J3.14 = VBUS / 5 V input",
+          "J3.15 = GND / common ground",
+          "3.3 V UART logic; J3.4 is a 3.3 V output; select one supply",
+          "Retain these pads on the carrier side after USB removal; verify cut geometry on the assembled variant"
+        ],
+        "format": {
+          "error": 0,
+          "warning": 52,
+          "info": 1,
+          "byCode": {
+            "SCHEMA_REQUIRED": 51,
+            "COMPANION_MISSING": 1,
+            "REF_UNVERIFIABLE": 1
+          }
+        },
+        "ir_resistors": {
+          "R26": "220Ω",
+          "R27": "1kΩ"
+        },
+        "evidence_scope": "Design pad assignments. Copper continuity, mechanical fit and powered operation require separate checks."
+      }
+    },
+    {
+      "command": "python cases.py changed-sheet",
+      "exit": 0,
+      "expected": {
+        "case_passed": true,
+        "ok": false,
+        "contacts": []
+      },
+      "output": {
+        "case_passed": true,
+        "result": {
+          "ok": false,
+          "mode": "uart",
+          "components": 34,
+          "pads": 138,
+          "issues": [
+            "Headers: schematic changed; re-export and review the reference netlist"
+          ],
+          "contacts": [],
+          "format": null,
+          "ir_resistors": {
+            "R26": "220Ω",
+            "R27": "1kΩ"
+          },
+          "evidence_scope": "Design pad assignments. Copper continuity, mechanical fit and powered operation require separate checks."
+        }
+      }
+    },
+    {
+      "command": "python gm_sdk.py --reference info",
+      "exit": 0,
+      "expected": {
+        "backend": "host-reference"
+      },
+      "output": {
+        "kit": "n32s032-usb-gm",
+        "protocol": 1,
+        "backend": "host-reference",
+        "commands": [
+          "info",
+          "random",
+          "sm3",
+          "ir_send"
+        ]
+      }
+    },
+    {
+      "command": "python gm_sdk.py --reference sm3 616263",
+      "exit": 0,
+      "expected": {
+        "digest_hex": "66c7f0f462eeedd9d1f2d46bdc10e4e24167c4875cf2f7a2297da02b8f4ba8e0"
+      },
+      "output": {
+        "digest_hex": "66c7f0f462eeedd9d1f2d46bdc10e4e24167c4875cf2f7a2297da02b8f4ba8e0"
+      }
+    },
+    {
+      "command": "python gm_sdk.py --reference ir_send 004952ff",
+      "exit": 0,
+      "expected": {
+        "path": "simulated-ir",
+        "received_hex": "004952ff",
+        "authenticated": true
+      },
+      "output": {
+        "path": "simulated-ir",
+        "authenticated": true,
+        "record_bytes": 33,
+        "received_hex": "004952ff"
+      }
+    }
+  ],
+  "extracted_unit_tests_passed": 12
+}
