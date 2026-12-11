@@ -6,6 +6,21 @@ from shutil import copytree
 from coreboard import DEFAULT, pcb_file, run
 
 class EngineeringCases(unittest.TestCase):
+    def test_schematic_changed_or_missing(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp) / "board"
+            copytree(DEFAULT.parent, root)
+            sheet = next(root.rglob("Headers.esch2"))
+            with sheet.open("a", encoding="utf8") as stream:
+                stream.write("\n")
+            for issue in ("schematic changed", "schematic sheet missing"):
+                result = run(root / DEFAULT.name, "uart")
+                self.assertFalse(result["ok"])
+                self.assertEqual(result["contacts"], [])
+                self.assertTrue(any(issue in message for message in result["issues"]))
+                if sheet.exists():
+                    sheet.unlink()
+
     def test_usb(self):
         result = run(DEFAULT, "usb")
         self.assertTrue(result["ok"], result["issues"])

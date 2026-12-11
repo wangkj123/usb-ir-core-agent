@@ -1,5 +1,6 @@
 """Extract and check the USB core's actual PCB connectivity. Python 3.10+."""
 import argparse
+import hashlib
 import json
 import subprocess
 import sys
@@ -8,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DEFAULT = ROOT / "hardware/usb-ir-core/USB-IR-Core.eprj3"
 REFERENCE = ROOT / "hardware/reference-netlist.json"
+SHEET_REFERENCE = ROOT / "hardware/sheet-baseline.json"
 
 def records(path):
     kind = None
@@ -71,6 +73,24 @@ def pcb_file(project):
         raise ValueError("Invalid PCB path")
     return path
 
+def check_sheets(project):
+    """A changed schematic must be reviewed before its frozen netlist can guide wiring."""
+    profile = json.loads(project.read_text(encoding="utf-8-sig"))["profile"]
+    baseline = json.loads(SHEET_REFERENCE.read_text(encoding="utf-8"))
+    issues = []
+    if set(profile["sheets"]) != set(baseline):
+        issues.append("Schematic sheet set differs from the reviewed board")
+    for uid, sheet in profile["sheets"].items():
+        schematic = profile["schematics"][sheet["schematic_uuid"]]["name"]
+        path = (project.parent / "sch" / schematic / (sheet["title"]+".esch2")).resolve()
+        if not path.is_relative_to(project.resolve().parent) or not path.is_file():
+            issues.append(f"{sheet['title']}: schematic sheet missing")
+            continue
+        source = path.read_text(encoding="utf-8-sig").encode("utf-8")
+        if hashlib.sha256(source).hexdigest() != baseline.get(uid):
+            issues.append(f"{sheet['title']}: schematic changed; re-export and review the reference netlist")
+    return issues
+
 def mismatches(board, reference):
     issues = []
     for ref in sorted(board.keys() | reference.keys()):
@@ -115,11 +135,12 @@ def run(project, mode, cli=None):
         format_check = details["summary"]
     board = components(path)
     expected = json.loads(REFERENCE.read_text(encoding="utf-8"))
-    issues = mismatches(board, expected)
+    issues = check_sheets(project) + mismatches(board, expected)
     return {"ok": not issues, "mode": mode, "components": len(board),
             "pads": sum(len(c["pins"]) for c in board.values()), "issues": issues,
             "contacts": [] if issues else wiring(board, mode), "format": format_check,
-            "ir_resistors": {ref:board.get(ref, {}).get("value") for ref in ("R26","R27")}}
+            "ir_resistors": {ref:board.get(ref, {}).get("value") for ref in ("R26","R27")},
+            "evidence_scope": "Design pad assignments. Copper continuity, mechanical fit and powered operation require separate checks."}
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
