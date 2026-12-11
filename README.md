@@ -1,8 +1,8 @@
-# USB 红外加密串口多合一核心板设计助手
+# N32S032 国密算法开发板与加密红外串口设计助手
 
 #嘉立创EDA AI生态热身赛
 
-本项目将 N32S032 USB 核心板的真实设计约束交给 AI Agent 和可重复运行的工程检查程序。面向需要把同一块模块用于桌面调试、串口接线、插接和母板焊接的硬件开发者。
+用同一块 N32S032 USB 核心板做国密算法二次开发、加密红外串口和嵌入式核心板。开发者可从 USB CDC 虚拟串口或 3.3 V UART 使用同一套开发接口。设计助手读取嘉立创 EDA 工程，按 USB 直插、杜邦线、排针或载板焊装生成接线表，并把实际引脚与开发包示例对应起来。
 
 ## 立项目标
 
@@ -36,9 +36,21 @@ python -m unittest discover -s tests -v
 |原理图变化|程序更改临时副本的 Headers 页，识别该页指纹变化，返回空接线表。此用例的预期结果为成功拦截。|
 |加密帧|随机生成单向会话密钥，正确收回二进制载荷，篡改与重放均被拒绝。发送和接收在主机内运行。|
 
-每例应返回 `case_passed: true`。原始 JSON、各装配方式 CSV 和 CLI 格式检查结果位于 [evidence](evidence)。[观看或下载 56 秒演示](media/demo.mp4)
+每例应返回 `case_passed: true`。原始 JSON、各装配方式 CSV 和 CLI 格式检查结果位于 [evidence](evidence)。[观看或下载 72 秒演示](media/demo.mp4)
 
 [浏览器播放演示并查看参赛简介](https://wangkj123.github.io/usb-ir-core-agent/)
+
+## 国密算法开发包
+
+`gm_sdk.py` 提供 Python 调用接口、命令行、USB CDC/UART 共用的串口传输层和主机参考端点。可先在电脑上生成 SM3 摘要、调用随机数接口，或把串口字节封装为 SM4-GCM 加密帧，经模拟红外链路验证收发。
+
+```console
+python gm_sdk.py --reference info
+python gm_sdk.py --reference sm3 616263
+python gm_sdk.py --reference ir_send 004952ff
+```
+
+板端固件实现约定接口后即可把 `--reference` 换成 `--port` 加相应设备名。接口说明包含帧格式、命令、接线和真板验收清单。[开发包与板端协议](docs/sdk.md)
 
 ## 在嘉立创 EDA 和 AI 宿主中使用
 

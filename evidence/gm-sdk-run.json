@@ -1,0 +1,29 @@
+{
+  "local_time": "2026-12-11T10:57:17+08:00",
+  "host": "Codex / GPT-6",
+  "commands": {
+    "python gm_sdk.py --reference info": {
+      "kit": "n32s032-usb-gm",
+      "protocol": 1,
+      "backend": "host-reference",
+      "commands": [
+        "info",
+        "random",
+        "sm3",
+        "ir_send"
+      ]
+    },
+    "python gm_sdk.py --reference sm3 616263": {
+      "digest_hex": "66c7f0f462eeedd9d1f2d46bdc10e4e24167c4875cf2f7a2297da02b8f4ba8e0"
+    },
+    "python gm_sdk.py --reference ir_send 004952ff": {
+      "path": "simulated-ir",
+      "authenticated": true,
+      "record_bytes": 33,
+      "received_hex": "004952ff"
+    }
+  },
+  "automated_tests_passed": 12,
+  "board_io": "pending",
+  "video_seconds": 72
+}

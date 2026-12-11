@@ -1,15 +1,15 @@
 # 立项与视频发布资料
 
-项目名称为 **USB 红外加密串口多合一核心板设计助手**。选择 AI Agent 赛道（Skill），模型厂商和版本填写 OpenAI GPT-6，运行宿主为 Codex。
+立项名称为 **USB 红外加密串口多合一核心板设计助手**。选择 AI Agent 赛道（Skill），模型厂商和版本填写 OpenAI GPT-6，运行宿主为 Codex。作品展示名称为 **N32S032 国密算法开发板与加密红外串口设计助手**。
 
-**一句话介绍**　让 AI 直接读嘉立创 EDA 工程，根据 USB、杜邦线、排针或焊装需求出具可复核的核心板接线表。
+**一句话介绍**　把 N32S032 做成可经 USB 或 UART 二次开发的国密算法开发板，并通过红外传输经过加密的串口数据。
 
-**项目目标简述**　硬件开发人员在调试桌上使用 USB，做载板时则要保留供电、共地和串口信号。一次看反引脚或使用过期图纸，就可能做错载板。本工具从 N32S032 核心板的四页原理图与 PCB 核对红外电阻及接口网络，输出装配接线表。当图纸变化或焊盘网络不一致时，定位差异并停止出表。配套加密帧案例用于在主机上验证后续红外无线串口的协议设计。
+**项目目标简述**　N32S032 核心板支持 USB 直插、杜邦线 UART、排针与载板焊装四种集成方式。开发包为 USB CDC 与 UART 提供同一份接口约定，打通上位机调用、SM3 摘要验证与 SM4-GCM 加密数据帧。红外场景演示将应用字节加密后交给接收端校验。AI Skill 读取嘉立创 EDA 工程，核对实际引脚及限流电阻，自动生成接线表，并拦截图纸与焊盘网络不一致的情况。当前演示使用主机参考端点，板端接口与光链路另行实测。
 
-**评委操作**　运行 `python cases.py solder --csv generated/solder.csv`，与 PCB 上 J2.8、J2.9、J3.14、J3.15 交叉核对。运行 `python cases.py changed-sheet` 观察设计变化，再运行 `python cases.py secure-link` 检查受损数据和重放帧。
+**评委操作**　运行 `python cases.py solder --csv generated/solder.csv` 核对载板引脚。运行 `python gm_sdk.py --reference sm3 616263` 得到 `abc` 的 SM3 摘要。运行 `python gm_sdk.py --reference ir_send 004952ff` 查看模拟红外加密收发。运行 `python cases.py secure-link` 检查篡改和重放。
 
-**视频标题**　从 USB 调试到载板焊装：让 AI 从嘉立创 EDA 工程生成接线表
+**视频标题**　N32S032 国密算法开发板、加密红外串口与 AI 接线检查
 
-**视频简介**　同一块 USB 红外核心板，换成杜邦线或焊到载板时，如何找到真实引脚？演示使用真实 PCB 与原理图，现场运行接线、图纸变化和加密环回案例。片中终端文本取自命令的实际输出，铜线图由工程数据绘制。仓库提供工程、脚本、案例及状态表。#嘉立创EDA AI生态热身赛
+**视频简介**　演示 USB 与 UART 共用的开发接口、SM3 摘要、SM4-GCM 红外帧的模拟收发，以及如何用 AI 从嘉立创 EDA 工程出具接线表。片中终端文本取自真实命令输出。仓库提供工程、开发包、协议、案例和验收表。#嘉立创EDA AI生态热身赛
 
-[项目主页](https://github.com/wangkj123/usb-ir-core-agent) · [演示视频](../media/demo.mp4) · [官方活动](https://oshwhub.com/activities/ai-hardware-tool-ecosystem)
+[公开仓库](https://github.com/wangkj123/usb-ir-core-agent) · [在线视频](https://wangkj123.github.io/usb-ir-core-agent/) · [官方活动](https://oshwhub.com/activities/ai-hardware-tool-ecosystem)
