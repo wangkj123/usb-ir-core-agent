@@ -1,0 +1,639 @@
+﻿{
+  "mode": "routed",
+  "skipped": [],
+  "findings": [
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (BAT) is 8.7 mil from via (GND) at [1544,648] — min 10",
+      "a": "BAT",
+      "b": "GND",
+      "at": [
+        1544,
+        648
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (BAT) is 8.9 mil from pad U1.5 (PROG) at [1643,713] — min 10",
+      "a": "BAT",
+      "b": "PROG",
+      "at": [
+        1643,
+        713
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (CTRL) is 6.2 mil from pad U2.4 (LAMP) at [1946,399] — min 10",
+      "a": "CTRL",
+      "b": "LAMP",
+      "at": [
+        1946,
+        399
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (CTRL) is 6.2 mil from pad U2.4 (LAMP) at [2067,433] — min 10",
+      "a": "CTRL",
+      "b": "LAMP",
+      "at": [
+        2067,
+        433
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (BUF) is 5.9 mil from track (GND) at [2512,731] — min 10",
+      "a": "BUF",
+      "b": "GND",
+      "at": [
+        2512,
+        731
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (BUF) is 5.9 mil from track (GND) at [2512,731] — min 10",
+      "a": "BUF",
+      "b": "GND",
+      "at": [
+        2512,
+        731
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (BUF) is 5.1 mil from track (GND) at [2606,633] — min 10",
+      "a": "BUF",
+      "b": "GND",
+      "at": [
+        2606,
+        633
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (BUF) is 5.1 mil from track (GND) at [2606,633] — min 10",
+      "a": "BUF",
+      "b": "GND",
+      "at": [
+        2606,
+        633
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (BUF) is 5.1 mil from track (GND) at [2606,633] — min 10",
+      "a": "BUF",
+      "b": "GND",
+      "at": [
+        2606,
+        633
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (DRIVE) is 7.5 mil from pad U2.5 (CTRL) at [2277,429] — min 10",
+      "a": "DRIVE",
+      "b": "CTRL",
+      "at": [
+        2277,
+        429
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (DRIVE) is 7.5 mil from pad U2.6 (RAMP) at [2274,479] — min 10",
+      "a": "DRIVE",
+      "b": "RAMP",
+      "at": [
+        2274,
+        479
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (DRIVE) is 6.2 mil from pad U2.6 (RAMP) at [2178,483] — min 10",
+      "a": "DRIVE",
+      "b": "RAMP",
+      "at": [
+        2178,
+        483
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (AMP_OUT) is 6.1 mil from pad U3.8 (LAMP) at [2627,903] — min 10",
+      "a": "AMP_OUT",
+      "b": "LAMP",
+      "at": [
+        2627,
+        903
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 6.1 mil from pad U2.3 (DRIVE) at [2034,527] — min 10",
+      "a": "LAMP",
+      "b": "DRIVE",
+      "at": [
+        2034,
+        527
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 6.1 mil from pad U2.3 (DRIVE) at [1964,491] — min 10",
+      "a": "LAMP",
+      "b": "DRIVE",
+      "at": [
+        1964,
+        491
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 7.7 mil from pad U2.3 (DRIVE) at [1966,525] — min 10",
+      "a": "LAMP",
+      "b": "DRIVE",
+      "at": [
+        1966,
+        525
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (RAMP) is 6.0 mil from pad U2.8 (LAMP) at [2238,627] — min 10",
+      "a": "RAMP",
+      "b": "LAMP",
+      "at": [
+        2238,
+        627
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 6.1 mil from pad U2.1 (GND) at [1964,609] — min 10",
+      "a": "LAMP",
+      "b": "GND",
+      "at": [
+        1964,
+        609
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 6.1 mil from pad U2.2 (RAMP) at [1964,609] — min 10",
+      "a": "LAMP",
+      "b": "RAMP",
+      "at": [
+        1964,
+        609
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 8.0 mil from pad U2.3 (DRIVE) at [1966,529] — min 10",
+      "a": "LAMP",
+      "b": "DRIVE",
+      "at": [
+        1966,
+        529
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (VBUS) is 6.2 mil from pad Q1.2 (BAT) at [1815,673] — min 10",
+      "a": "VBUS",
+      "b": "BAT",
+      "at": [
+        1815,
+        673
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (VBUS) is 6.7 mil from pad Q1.2 (BAT) at [1866,753] — min 10",
+      "a": "VBUS",
+      "b": "BAT",
+      "at": [
+        1866,
+        753
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (VBUS) is 6.1 mil from pad R2.2 (GND) at [1789,438] — min 10",
+      "a": "VBUS",
+      "b": "GND",
+      "at": [
+        1789,
+        438
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (VBUS) is 8.6 mil from pad R2.2 (GND) at [1818,441] — min 10",
+      "a": "VBUS",
+      "b": "GND",
+      "at": [
+        1818,
+        441
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (VBUS) is 6.1 mil from pad R2.2 (GND) at [1820,505] — min 10",
+      "a": "VBUS",
+      "b": "GND",
+      "at": [
+        1820,
+        505
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (VBUS) is 9.2 mil from pad C1.2 (GND) at [1591,424] — min 10",
+      "a": "VBUS",
+      "b": "GND",
+      "at": [
+        1591,
+        424
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (VBUS) is 6.6 mil from pad C1.2 (GND) at [1480,442] — min 10",
+      "a": "VBUS",
+      "b": "GND",
+      "at": [
+        1480,
+        442
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 8.5 mil from pad R8.1 (AMP_OUT) at [2571,1063] — min 10",
+      "a": "LAMP",
+      "b": "AMP_OUT",
+      "at": [
+        2571,
+        1063
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 9.4 mil from pad R8.1 (AMP_OUT) at [2641,1111] — min 10",
+      "a": "LAMP",
+      "b": "AMP_OUT",
+      "at": [
+        2641,
+        1111
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 9.1 mil from pad R8.1 (AMP_OUT) at [2665,1108] — min 10",
+      "a": "LAMP",
+      "b": "AMP_OUT",
+      "at": [
+        2665,
+        1108
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 9.5 mil from pad R8.1 (AMP_OUT) at [2697,1133] — min 10",
+      "a": "LAMP",
+      "b": "AMP_OUT",
+      "at": [
+        2697,
+        1133
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 7.5 mil from pad D1.2 (LED_K) at [2943,1161] — min 10",
+      "a": "LAMP",
+      "b": "LED_K",
+      "at": [
+        2943,
+        1161
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 6.1 mil from pad R8.2 (BASE) at [2673,1024] — min 10",
+      "a": "LAMP",
+      "b": "BASE",
+      "at": [
+        2673,
+        1024
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 6.6 mil from pad R8.2 (BASE) at [2671,1102] — min 10",
+      "a": "LAMP",
+      "b": "BASE",
+      "at": [
+        2671,
+        1102
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (LAMP) is 9.5 mil from pad R8.1 (AMP_OUT) at [2671,1102] — min 10",
+      "a": "LAMP",
+      "b": "AMP_OUT",
+      "at": [
+        2671,
+        1102
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (PROG) is 7.9 mil from pad U1.3 (BAT) at [1505,552] — min 10",
+      "a": "PROG",
+      "b": "BAT",
+      "at": [
+        1505,
+        552
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (PROG) is 9.0 mil from via (GND) at [1505,552] — min 10",
+      "a": "PROG",
+      "b": "GND",
+      "at": [
+        1505,
+        552
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (PROG) is 8.8 mil from pad U1.1 () at [1448,659] — min 10",
+      "a": "PROG",
+      "b": "",
+      "at": [
+        1448,
+        659
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (PROG) is 8.8 mil from pad U1.2 (GND) at [1448,659] — min 10",
+      "a": "PROG",
+      "b": "GND",
+      "at": [
+        1448,
+        659
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (PROG) is 8.8 mil from pad U1.3 (BAT) at [1448,659] — min 10",
+      "a": "PROG",
+      "b": "BAT",
+      "at": [
+        1448,
+        659
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (PROG) is 6.2 mil from pad U1.1 () at [1453,714] — min 10",
+      "a": "PROG",
+      "b": "",
+      "at": [
+        1453,
+        714
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (PROG) is 6.1 mil from pad U1.1 () at [1489,718] — min 10",
+      "a": "PROG",
+      "b": "",
+      "at": [
+        1489,
+        718
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (GND) is 7.5 mil from pad R5.1 (SCALE) at [2671,350] — min 10",
+      "a": "GND",
+      "b": "SCALE",
+      "at": [
+        2671,
+        350
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (GND) is 7.5 mil from pad R3.2 (RAMP) at [2176,325] — min 10",
+      "a": "GND",
+      "b": "RAMP",
+      "at": [
+        2176,
+        325
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (GND) is 7.5 mil from pad R3.1 (DRIVE) at [2176,325] — min 10",
+      "a": "GND",
+      "b": "DRIVE",
+      "at": [
+        2176,
+        325
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (GND) is 6.1 mil from pad U3.2 (BUF) at [2327,713] — min 10",
+      "a": "GND",
+      "b": "BUF",
+      "at": [
+        2327,
+        713
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (GND) is 6.5 mil from pad U3.2 (BUF) at [2509,709] — min 10",
+      "a": "GND",
+      "b": "BUF",
+      "at": [
+        2509,
+        709
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (GND) is 8.9 mil from pad U3.3 (RAMP) at [2509,709] — min 10",
+      "a": "GND",
+      "b": "RAMP",
+      "at": [
+        2509,
+        709
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (GND) is 6.2 mil from pad U3.3 (RAMP) at [2513,670] — min 10",
+      "a": "GND",
+      "b": "RAMP",
+      "at": [
+        2513,
+        670
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (FB) is 8.0 mil from pad R7.1 (SENSE) at [2923,685] — min 10",
+      "a": "FB",
+      "b": "SENSE",
+      "at": [
+        2923,
+        685
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D001",
+      "level": "error",
+      "msg": "track (FB) is 9.4 mil from pad R7.1 (SENSE) at [2878,704] — min 10",
+      "a": "FB",
+      "b": "SENSE",
+      "at": [
+        2878,
+        704
+      ],
+      "fix": "space is tight: move the parts with pcb.place, reroute the segment in pcb.tracks, enlarge board.width/height in design.json, or lower pcb.rules.clearance for fine-pitch parts"
+    },
+    {
+      "code": "D006",
+      "level": "warn",
+      "msg": "no copper pour on the board (expected a ground plane)",
+      "fix": "add the ground pour in the EasyEDA client (this skill never pours); or record why a plane is not required"
+    },
+    {
+      "code": "D007",
+      "level": "warn",
+      "msg": "8 pad(s) have no net: J1.3 J1.4 J1.5 J1.6 J1.7 J1.8",
+      "fix": "re-run build.js --force — PCB pad nets come from parts[].pins; a pad with no net means its pin mapping lost an entry"
+    }
+  ],
+  "errors": 51,
+  "warnings": 2,
+  "score": 0,
+  "counts": {
+    "pads": 69,
+    "tracks": 161,
+    "vias": 2,
+    "pours": 0
+  }
+}

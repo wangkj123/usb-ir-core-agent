@@ -1,0 +1,23 @@
+{
+  "case_passed": true,
+  "result": {
+    "ok": true,
+    "mode": "usb",
+    "components": 34,
+    "pads": 138,
+    "issues": [],
+    "contacts": [
+      "J1.1 = VBUS",
+      "J1.2 = USB_DM",
+      "J1.3 = USB_DP",
+      "J1.4 = GND",
+      "Supply from USB only"
+    ],
+    "format": null,
+    "ir_resistors": {
+      "R26": "220Ω",
+      "R27": "1kΩ"
+    },
+    "evidence_scope": "Design pad assignments. Copper continuity, mechanical fit and powered operation require separate checks."
+  }
+}

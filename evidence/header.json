@@ -1,0 +1,24 @@
+{
+  "case_passed": true,
+  "result": {
+    "ok": true,
+    "mode": "header",
+    "components": 34,
+    "pads": 138,
+    "issues": [],
+    "contacts": [
+      "J2.8 = GPIO22 / UART0_TX -> host RX",
+      "J2.9 = GPIO23 / UART0_RX <- host TX",
+      "J3.14 = VBUS / 5 V input",
+      "J3.15 = GND / common ground",
+      "3.3 V UART logic; J3.4 is a 3.3 V output; select one supply",
+      "Plug into mating 2 x 15 positions on two rows; verify orientation from pad 1"
+    ],
+    "format": null,
+    "ir_resistors": {
+      "R26": "220Ω",
+      "R27": "1kΩ"
+    },
+    "evidence_scope": "Design pad assignments. Copper continuity, mechanical fit and powered operation require separate checks."
+  }
+}

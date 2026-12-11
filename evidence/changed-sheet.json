@@ -1,0 +1,19 @@
+{
+  "case_passed": true,
+  "result": {
+    "ok": false,
+    "mode": "uart",
+    "components": 34,
+    "pads": 138,
+    "issues": [
+      "Headers: schematic changed; re-export and review the reference netlist"
+    ],
+    "contacts": [],
+    "format": null,
+    "ir_resistors": {
+      "R26": "220Ω",
+      "R27": "1kΩ"
+    },
+    "evidence_scope": "Design pad assignments. Copper continuity, mechanical fit and powered operation require separate checks."
+  }
+}

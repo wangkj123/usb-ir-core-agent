@@ -1,0 +1,7 @@
+﻿assembly,connection_or_requirement
+header,J2.8 = GPIO22 / UART0_TX -> host RX
+header,J2.9 = GPIO23 / UART0_RX <- host TX
+header,J3.14 = VBUS / 5 V input
+header,J3.15 = GND / common ground
+header,3.3 V UART logic; J3.4 is a 3.3 V output; select one supply
+header,Plug into mating 2 x 15 positions on two rows; verify orientation from pad 1

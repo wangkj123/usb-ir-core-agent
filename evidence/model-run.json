@@ -1,0 +1,47 @@
+{
+  "local_time": "2026-12-11T10:31:55+08:00",
+  "host": "Codex",
+  "model_vendor": "OpenAI",
+  "model": "GPT-6",
+  "skill": "skills/usb-ir-core/SKILL.md",
+  "eda_version": "4.1.128.eafc08c8",
+  "python": "3.12.7",
+  "scenarios": [
+    {
+      "command": "python cases.py usb",
+      "exit": 0,
+      "case_passed": true,
+      "reference": "evidence/usb.json"
+    },
+    {
+      "command": "python cases.py uart",
+      "exit": 0,
+      "case_passed": true,
+      "reference": "evidence/uart.json"
+    },
+    {
+      "command": "python cases.py header",
+      "exit": 0,
+      "case_passed": true,
+      "reference": "evidence/header.json"
+    },
+    {
+      "command": "python cases.py solder",
+      "exit": 0,
+      "case_passed": true,
+      "reference": "evidence/solder.json"
+    },
+    {
+      "command": "python cases.py changed-sheet",
+      "exit": 0,
+      "case_passed": true,
+      "reference": "evidence/changed-sheet.json"
+    },
+    {
+      "command": "python cases.py secure-link",
+      "exit": 0,
+      "case_passed": true,
+      "reference": "evidence/secure-link.json"
+    }
+  ]
+}

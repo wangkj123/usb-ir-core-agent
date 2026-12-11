@@ -1,0 +1,10 @@
+{
+  "case_passed": true,
+  "result": {
+    "mode": "SM4-GCM host loopback",
+    "payload_hex": "00496e6672617265642055415254ff",
+    "record_bytes": 44,
+    "tamper": "authentication failed",
+    "replay": "duplicate or out-of-order record"
+  }
+}

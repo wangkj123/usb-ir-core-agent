@@ -1,0 +1,6 @@
+﻿assembly,connection_or_requirement
+usb,J1.1 = VBUS
+usb,J1.2 = USB_DM
+usb,J1.3 = USB_DP
+usb,J1.4 = GND
+usb,Supply from USB only

@@ -1,0 +1,18 @@
+﻿{
+  "match": true,
+  "summary": {
+    "schematic": {
+      "pins": 61,
+      "nets": 15,
+      "parts": 23
+    },
+    "pcb": [
+      {
+        "pcb": "PCB1",
+        "pads": 69
+      }
+    ],
+    "unconnected": 0
+  },
+  "issues": []
+}

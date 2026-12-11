@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "value": {
+    "board": "USB-IR-Core",
+    "count": 34,
+    "pages": [
+      "Core",
+      "Headers",
+      "IR-Receiver",
+      "IR-Emitter"
+    ]
+  },
+  "logs": [],
+  "durationMs": 16857
+}

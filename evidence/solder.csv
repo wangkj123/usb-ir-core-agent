@@ -1,0 +1,7 @@
+﻿assembly,connection_or_requirement
+solder,J2.8 = GPIO22 / UART0_TX -> host RX
+solder,J2.9 = GPIO23 / UART0_RX <- host TX
+solder,J3.14 = VBUS / 5 V input
+solder,J3.15 = GND / common ground
+solder,3.3 V UART logic; J3.4 is a 3.3 V output; select one supply
+solder,Retain these pads on the carrier side after USB removal; verify cut geometry on the assembled variant

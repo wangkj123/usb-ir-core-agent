@@ -1,0 +1,6 @@
+﻿assembly,connection_or_requirement
+uart,J2.8 = GPIO22 / UART0_TX -> host RX
+uart,J2.9 = GPIO23 / UART0_RX <- host TX
+uart,J3.14 = VBUS / 5 V input
+uart,J3.15 = GND / common ground
+uart,3.3 V UART logic; J3.4 is a 3.3 V output; select one supply

@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "mode": "usb",
+  "components": 34,
+  "pads": 138,
+  "issues": [],
+  "contacts": [
+    "J1.1 = VBUS",
+    "J1.2 = USB_DM",
+    "J1.3 = USB_DP",
+    "J1.4 = GND",
+    "Supply from USB only"
+  ],
+  "format": {
+    "error": 0,
+    "warning": 52,
+    "info": 2,
+    "byCode": {
+      "SCHEMA_REQUIRED": 51,
+      "COMPANION_MISSING": 1,
+      "CRLF_DETECTED": 1,
+      "REF_UNVERIFIABLE": 1
+    }
+  },
+  "ir_resistors": {
+    "R26": "220Ω",
+    "R27": "1kΩ"
+  },
+  "evidence_scope": "Design pad assignments. Copper continuity, mechanical fit and powered operation require separate checks."
+}
