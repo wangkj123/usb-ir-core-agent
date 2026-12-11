@@ -38,6 +38,8 @@ python -m unittest discover -s tests -v
 
 每例应返回 `case_passed: true`。原始 JSON、各装配方式 CSV 和 CLI 格式检查结果位于 [evidence](evidence)。[观看或下载 56 秒演示](media/demo.mp4)
 
+[浏览器播放演示并查看参赛简介](https://wangkj123.github.io/usb-ir-core-agent/)
+
 ## 在嘉立创 EDA 和 AI 宿主中使用
 
 在嘉立创 EDA 专业版打开 `hardware/usb-ir-core/USB-IR-Core.eprj3`，保留它旁边的 `sch` 和 `pcb` 目录。使用支持本地 Skill 的 AI 宿主加载 `skills/usb-ir-core/SKILL.md`，从仓库根目录发出任务，例如“用这个工程核对去 USB 后的载板供电、串口与红外限流，生成接线表”。Skill 先调用程序，再用工程返回的位号与网络回答。可手动复现同一检查。
